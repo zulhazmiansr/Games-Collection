@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Game List - Ubisoft Style</title>
+  <style>
+     body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0e0e10;
+      color: #ffffff;
+    }
+
+    header {
+      background: #111317;
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 2px solid cyan;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 24px;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+
+    .game-container {
+      padding: 40px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 30px;
+    }
+
+    .game-card {
+      border: 2px cyan solid;
+      background: hsl(220, 10%, 11%);
+      border-radius: 12px;
+      overflow: hidden;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .game-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0px 0px 20px cyan;
+    }
+
+    .game-card img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+    }
+
+    .game-card .info {
+      padding: 20px;
+    }
+
+    .info h2 {
+      margin: 0 0 10px;
+      font-size: 18px;
+    }
+
+    .info p {
+      margin: 0;
+      opacity: 0.7;
+      font-size: 14px;
+      line-height: 1.4;
+    }
+
+    .back-btn {
+    display: inline-block;
+    margin: 20px;
+    padding: 10px 18px;
+    background-color: #111;
+    color: #fff; /* text white */
+    border: 2px solid cyan;
+    border-radius: 10px;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.back-btn:link,
+.back-btn:visited {
+    color: #fff; /* keep white even after clicked */
+}
+
+.back-btn:hover {
+    background-color: cyan;
+    color: #111;
+    box-shadow: 0 0 15px cyan;
+}
+
+.nav-btn {
+            display: inline-block;
+            margin: 3px 10px 0px 10px;
+            padding: 10px 20px;
+            color: #00ffff;
+            text-decoration: none;
+            font-weight: bold;
+            border: 2px solid #00ffff;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+        }
+
+        .nav-btn:hover {
+            color: #0d1117;
+            background-color: #00ffff;
+            box-shadow: 0 0 10px #00ffff, 0 0 20px #00ffff, 0 0 40px #00ffff;
+        }
+    </style>
+</head>
+<body>
+  
+  <header>
+    <h1>Action Games</h1><a href="" class="back-btn">Back</a>                                    
+  </header>
+  <div>
+        <a href="home.html" class="nav-btn">Home</a>
+        <a href="allgamescollection.html" class="nav-btn">All Games Collection</a>
+        <a href="genre.html" class="nav-btn">Genre</a>
+        <a href="about.html" class="nav-btn">About</a>
+    </div>
+  
+  <div class="game-container">
+    <div class="game-card">
+      <img src="Devil May Cry.jpg" alt="Devil May Cry" />
+      <div class="info">
+        <h2>Devi May Cry 5</h2>
+      </div>
+    </div>
+
+    <div class="game-card">
+      <img src="Sekiro Shadows Die Twice.jpg" alt="Game 2" />
+      <div class="info">
+        <h2>Sekiro: Shadows</h2>
+      </div>
+    </div>
+
+    <div class="game-card">
+      <img src="Black Myth Wukong.jpg" alt="Game 3" />
+      <div class="info">
+        <h2>Black Myth: Wukong</h2>
+      </div>
+    </div>
+
+    <div class="game-card">
+      <img src="Hitman.jpg" alt="Game 4" />
+      <div class="info">
+        <h2>Hitman</h2>
+      </div>
+    </div>
+
+    <div class="game-card">
+      <img src="Metal Gear Solid.jpg" alt="Game 5" />
+      <div class="info">
+        <h2>Metal Gear Solid </h2>
+      </div>
+    </div>
+
+    <div class="game-card">
+      <img src="Firewatch.jpg" alt="game 1" />
+      <div class="info">
+        <h2>Firewatch</h2>
+      </div>
+    </div>
+
+    <div class="game-card">
+      <img src="Uncharted.jpg" alt="Game 2" />
+      <div class="info">
+        <h2>Uncharted</h2>
+      </div>
+    </div>
+
+    <div class="game-card">
+      <img src="Horizon Zero Dawn.jpg" alt="Game 3" />
+      <div class="info">
+        <h2>Horizon Zero Dawn</h2>
+      </div>
+    </div>
+
+    <div class="game-card">
+      <img src="Zelda.jpg" alt="Game 4" />
+      <div class="info">
+        <h2>The Legend of Zelda</h2>
+      </div>
+    </div>
+
+    <div class="game-card">
+      <img src="Tomb Raider.jpg" alt="Game 5" />
+      <div class="info">
+        <h2>Tomb Raider</h2>
+      </div>
+    </div>
+
+    <div class="game-card">
+      <img src="Valorant.jpg" alt="game 1">
+      <div class="info">
+        <h2>Valorant</h2>
+      </div>
+    </div>
+
+    <div class="game-card">
+      <img src="Battlefield 6.jpg">        
+      <div class="info">
+        <h2>Battlefield 6</h2>
+      </div>
+    </div>
+
+    <div class="game-card">
+      <img src="COD.jpg">
+      <div class="info">
+        <h2>Call of Duty: Black Ops 7</h2>
+      </div>
+    </div>
+
+    <div class="game-card">
+      <img src="CSGO.jpg">
+      <div class="info">
+        <h2>Counter Strike: Go</h2>
+      </div>
+    </div>
+
+    <div class="game-card">
+      <img src="Halo.jpg">
+      <div class="info">
+        <h2>Halo Infinite</h2>
+      </div>
+    </div>
+
+    <div class="game-card">
+      <img src="Untill Dawn.jpg" alt="game 1" />
+      <div class="info">
+        <h2>Untill Dawn</h2>
+      </div>
+    </div>
+
+    <div class="game-card">
+      <img src="FNAF.jpg" alt="Game 2" />
+      <div class="info">
+        <h2>Five Nights at Freddy's</h2>
+      </div>
+    </div>
+
+    <div class="game-card">
+      <img src="Phasmophobia.jpg" alt="Game 3" />
+      <div class="info">
+        <h2>Phasmophobia</h2>
+      </div>
+    </div>
+
+    <div class="game-card">
+      <img src="RER.jpg" alt="Game 4" />
+      <div class="info">
+        <h2>Resident Evil: Requiem</h2>
+      </div>
+    </div>
+
+    <div class="game-card">
+      <img src="Silent Hill.jpg" alt="Game 5" />
+      <div class="info">
+        <h2>Silent Hill: f</h2>
+      </div>
+    </div>
+
+    <div class="game-card">
+      <img src="fifa.jpg" alt="game 1" />
+      <div class="info">
+        <h2>FIFA</h2>
+      </div>
+    </div>
+
+    <div class="game-card">
+      <img src="Rocket League.jpg" alt="Game 2" />
+      <div class="info">
+        <h2>Rocket League</h2>
+      </div>
+    </div>
+
+    <div class="game-card">
+      <img src="NBA.jpg" alt="Game 3" />
+      <div class="info">
+        <h2>NBA 2023</h2>
+      </div>
+    </div>
+
+    <div class="game-card">
+      <img src="F1.jpg" alt="Game 4" />
+      <div class="info">
+        <h2>F1: Series</h2>
+      </div>
+    </div>
+
+    <div class="game-card">
+      <img src="PES.jpg" alt="Game 5" />
+      <div class="info">
+        <h2>Pro Evolution soccer 2026</h2>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
+
+
